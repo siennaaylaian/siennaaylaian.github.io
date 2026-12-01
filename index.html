@@ -157,11 +157,11 @@ nav a.cta:active{box-shadow:inset -1px -1px 0 rgba(255,255,255,.7),inset 1px 1px
 @keyframes slideUp{0%{opacity:0;transform:translateY(36px)}100%{opacity:1;transform:none}}
 .type-caret{display:inline-block;width:3px;height:.85em;background:var(--pop);margin-left:5px;vertical-align:-.06em;animation:caretblink .8s steps(1) infinite}
 @keyframes caretblink{50%{opacity:0}}
-html.js .portrait-wrap{animation:popIn 1.05s cubic-bezier(.34,1.4,.45,1) both .35s}
-html.js .handnote{animation:popIn .7s cubic-bezier(.34,1.5,.45,1) both 1.25s}
-html.js .scribble.s1{animation:popIn .8s cubic-bezier(.34,1.5,.45,1) both 1s}
-html.js .scribble.s2{animation:popIn .8s cubic-bezier(.34,1.5,.45,1) both 1.15s}
-html.js .scribble.s3{animation:popIn .8s cubic-bezier(.34,1.5,.45,1) both 1.3s}
+html.js .portrait-wrap{animation:popIn .58s cubic-bezier(.34,1.4,.45,1) both .19s}
+html.js .handnote{animation:popIn .39s cubic-bezier(.34,1.5,.45,1) both .69s}
+html.js .scribble.s1{animation:popIn .44s cubic-bezier(.34,1.5,.45,1) both .55s}
+html.js .scribble.s2{animation:popIn .44s cubic-bezier(.34,1.5,.45,1) both .63s}
+html.js .scribble.s3{animation:popIn .44s cubic-bezier(.34,1.5,.45,1) both .72s}
 /* ---------- big-tile galleries ---------- */
 .bigtile{position:relative;display:block;width:100%;height:clamp(460px,80vh,800px);overflow:hidden;cursor:pointer;background:var(--paper-deep)}
 .bigtile .bt-img{position:absolute;left:0;top:-14%;width:100%;height:128%;object-fit:cover;will-change:transform;transform:translateY(var(--par,0px));transition:transform .25s linear}
@@ -185,31 +185,31 @@ html.js .scribble.s3{animation:popIn .8s cubic-bezier(.34,1.5,.45,1) both 1.3s}
 .scribble.s2{width:64px;height:64px;right:5%;bottom:9%;background:#9EC2D2;transform:translateY(var(--sy,0px)) rotate(-11deg)}
 .scribble.s3{width:28px;height:28px;left:5%;bottom:16%;background:#5C4630;transform:translateY(var(--sy,0px)) rotate(28deg)}
 .lily-sticker{position:absolute;left:-9%;bottom:-6%;width:clamp(100px,10vw,160px);transform:rotate(-14deg);z-index:5;filter:drop-shadow(0 12px 22px rgba(31,58,58,.4));pointer-events:none}
-html.js .lily-sticker{animation:popIn .9s cubic-bezier(.34,1.5,.45,1) both 1.55s}
-@media(max-width:820px){.lily-sticker{display:none}}
+html.js .lily-sticker{animation:popIn .5s cubic-bezier(.34,1.5,.45,1) both .85s}
+@media(max-width:999px){.lily-sticker{display:none}}
 .swirl-y2k{position:absolute;left:1%;bottom:0;height:clamp(340px,62vh,600px);z-index:1;opacity:.55;pointer-events:none;transform:scale(-1,-1) rotate(-14deg)}
 @keyframes swirlIn{0%{opacity:0;transform:scale(-.55,-.55) rotate(-34deg)}100%{opacity:.55;transform:scale(-1,-1) rotate(-14deg)}}
-html.js .swirl-y2k{animation:swirlIn 1s cubic-bezier(.3,1.2,.4,1) both 1.7s}
-@media(max-width:820px){.swirl-y2k{display:none}}
+html.js .swirl-y2k{animation:swirlIn .55s cubic-bezier(.3,1.2,.4,1) both .94s}
+@media(max-width:999px){.swirl-y2k{display:none}}
 .star-patch.sp2{right:auto;top:auto;left:-6%;bottom:-6%;width:clamp(72px,7vw,115px);transform:rotate(-22deg);z-index:5}
 html.js .star-patch.sp2{animation-delay:1.55s}
 .star-patch{position:absolute;right:15%;top:9%;width:clamp(92px,9vw,150px);transform:rotate(14deg);z-index:3;filter:drop-shadow(0 10px 18px rgba(59,43,30,.35));pointer-events:none}
-html.js .star-patch{animation:popIn .8s cubic-bezier(.34,1.5,.45,1) both 1.4s}
-@media(max-width:820px){.star-patch{display:none}}
+html.js .star-patch{animation:popIn .44s cubic-bezier(.34,1.5,.45,1) both .77s}
+@media(max-width:999px){.star-patch{display:none}}
 .handnote{position:absolute;top:-40px;left:-14px;z-index:4;font-family:'Caveat',cursive;font-weight:600;font-size:27px;color:#6B4A2E;transform:rotate(-7deg);display:flex;align-items:center;gap:4px}
 .handnote .harrow{width:44px;height:30px;background:var(--plum);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 40'%3E%3Cpath d='M4 6 C20 26 34 30 52 24 M44 18 L53 24 L45 31' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 40'%3E%3Cpath d='M4 6 C20 26 34 30 52 24 M44 18 L53 24 L45 31' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;margin-top:14px}
 .section-label h2{position:relative;font-size:30px;padding-bottom:8px}
 .section-label h2::after{content:'';position:absolute;left:0;right:-4px;bottom:0;height:9px;background:var(--pop);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 12' preserveAspectRatio='none'%3E%3Cpath d='M2 8 Q14 2 26 7 T50 7 T74 7 T98 7 T118 5' fill='none' stroke='black' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E") center/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 12' preserveAspectRatio='none'%3E%3Cpath d='M2 8 Q14 2 26 7 T50 7 T74 7 T98 7 T118 5' fill='none' stroke='black' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E") center/100% 100% no-repeat}
 .pcard-h:hover{transform:translateY(-5px) rotate(-1.2deg);box-shadow:7px 9px 0 var(--lilac)}
 .portrait-wrap:hover .portrait{transform:rotate(1.4deg) scale(1.01)}
-@media(max-width:820px){.scribble,.handnote{display:none}}
+@media(max-width:999px){.scribble,.handnote{display:none}}
 /* ---------- hero ---------- */
 .hero{
   padding:0;overflow:hidden;position:relative;display:block;width:100%;
   aspect-ratio:1600/725;min-height:0;background:url("assets/57fb812144f3ac0d.jpg") center/cover no-repeat;
 }
 .hero>div:first-of-type{padding-top:0;text-align:center}
-@media(max-width:820px){.hero{grid-template-columns:1fr;padding:40px 20px}.hero>div:first-of-type{padding-top:0}}
+@media(max-width:999px){.hero{grid-template-columns:1fr;padding:40px 20px}.hero>div:first-of-type{padding-top:0}}
 .hero h1{font-family:'Abril Fatface',serif;font-weight:400;font-size:clamp(40px,5.8vw,78px);line-height:1.06;max-width:16ch;letter-spacing:-.01em;margin-left:auto;margin-right:auto}
 .hero h1 em{font-style:normal;color:#35807D}
 .post-h2{font-family:'Abril Fatface',serif;font-weight:400;font-size:23px;margin:36px 0 12px;color:var(--pine)}
@@ -363,8 +363,8 @@ body.editing .text-size-ctl{display:flex}
 .post .filelink{display:inline-flex;align-items:center;gap:10px;margin:10px 0 22px;padding:14px 20px;background:var(--pine);color:var(--paper);text-decoration:none;border-radius:12px;border:1.5px solid var(--rule);font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.06em;box-shadow:4px 4px 0 var(--lilac-tint)}
 .post .filelink:hover{background:var(--plum)}
 /* case-study blocks ease in as you scroll to them */
-.post .pr{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
-.post .pr.pr-img{transform:translateY(34px) scale(.975)}
+.post .pr{opacity:0;transform:translateY(16px);transition:opacity .45s cubic-bezier(.2,.7,.2,1),transform .45s cubic-bezier(.2,.7,.2,1)}
+.post .pr.pr-img{transform:translateY(16px) scale(.985)}
 .post .pr.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.post .pr{opacity:1;transform:none;transition:none}}
 .post .divider{text-align:center;color:var(--pine);margin:34px 0;font-size:18px;letter-spacing:12px}
@@ -431,7 +431,7 @@ footer.site .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1
 .post-modal{position:fixed;inset:0;width:auto;max-height:none;overflow:auto;background:var(--paper-deep);border:none;border-radius:0;z-index:10011;opacity:0;pointer-events:none;transition:opacity .28s;transform:none}
 .post-modal.open{opacity:1;pointer-events:auto}
 .post-modal .post{max-width:880px;margin:0 auto;padding:48px clamp(32px,5vw,64px) 64px}
-.pm-x{position:sticky;top:14px;margin-left:calc(100% - 46px);z-index:6;width:38px;height:38px;border-radius:50%;background:var(--pine);color:var(--paper);border:1.5px solid var(--rule);font-size:22px;line-height:1;cursor:pointer}
+.pm-x{position:sticky;top:14px;margin-left:calc(100% - 52px);z-index:6;width:44px;height:44px;border-radius:50%;background:var(--pine);color:var(--paper);border:1.5px solid var(--rule);font-size:22px;line-height:1;cursor:pointer}
 .pm-back{position:sticky;top:14px;left:14px;margin-left:14px;z-index:6;display:inline-flex;align-items:center;gap:7px;
   background:linear-gradient(180deg,#DFFAF7 0%,#8FE0DA 48%,#2FA49E 52%,#5FC9C2 100%);
   color:#04211E;border:1.5px solid #12716C;border-radius:999px;
@@ -446,17 +446,17 @@ footer.site .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1
 .photo-lb img{max-width:92vw;max-height:80vh;border:10px solid #F4F0E3;box-shadow:0 30px 80px rgba(0,0,0,.5)}
 .photo-lb .lb-cap{font-family:'Archivo',sans-serif;font-size:15px;color:#F3EBDB;text-align:center;max-width:70ch}
 .pm-nav{position:sticky;top:46%;height:0;z-index:6;display:flex;justify-content:space-between;padding:0 10px;pointer-events:none}
-.pm-arrow{pointer-events:auto;height:40px;min-width:40px;padding:0 16px;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;background:var(--pine);color:var(--paper);border:1.5px solid var(--rule);line-height:1;cursor:pointer;opacity:.92}
+.pm-arrow{pointer-events:auto;height:44px;min-width:44px;padding:0 16px;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;background:var(--pine);color:var(--paper);border:1.5px solid var(--rule);line-height:1;cursor:pointer;opacity:.92}
 .pm-arrow .pm-chev{font-size:20px;margin-top:-2px}
 .pm-arrow .pm-lbl{font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
 @media(max-width:1260px){.pm-arrow{padding:0}.pm-arrow .pm-lbl{display:none}}
 .pm-arrow:hover{background:var(--plum);opacity:1}
 
 /* ---------- scroll reveal + whimsy interlude ---------- */
-html.js .reveal{opacity:0;transform:translateY(26px);filter:blur(6px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1),filter .8s cubic-bezier(.2,.7,.2,1)}
-html.js .reveal.rv-left{transform:translateX(-64px)}
-html.js .reveal.rv-right{transform:translateX(64px)}
-html.js .reveal.rv-delay{transition-delay:.16s}
+html.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .45s cubic-bezier(.2,.7,.2,1),transform .45s cubic-bezier(.2,.7,.2,1)}
+html.js .reveal.rv-left{transform:translateX(-24px)}
+html.js .reveal.rv-right{transform:translateX(24px)}
+html.js .reveal.rv-delay{transition-delay:.08s}
 html.js .reveal.in{opacity:1;transform:none;filter:none}
 @media (prefers-reduced-motion:reduce){html.js .reveal{opacity:1!important;transform:none!important;transition:none!important}}
 .interlude{position:relative;overflow:hidden;padding:clamp(90px,16vh,168px) 24px;text-align:center;border-bottom:1px solid var(--rule);background:radial-gradient(120% 95% at 50% 0%,var(--mist) 0%,var(--paper) 72%)}
@@ -476,7 +476,7 @@ html.js .reveal.in{opacity:1;transform:none;filter:none}
 .hero h1{position:absolute;left:15.5%;top:14.5%;margin:0;max-width:52%;color:#F6FCFB;text-shadow:0 3px 16px rgba(4,40,44,.55),0 0 34px rgba(150,240,235,.35);font-family:'Audiowide',cursive!important;font-weight:400;letter-spacing:.005em;line-height:1.18;font-size:clamp(22px,3.3vw,52px)!important}
 .hero h1 em{color:#9BE8DF;font-style:normal}
 .hero .squig svg{display:none}
-html.js .hero .sub{animation:padText .45s ease-out both 2.0s}
+html.js .hero .sub{animation:padText .25s ease-out both 1.1s}
 @keyframes padText{0%{opacity:0;transform:translateY(4px)}100%{opacity:1;transform:none}}
 /* tagline bar — a little "now playing" title-bar strip right under the name */
 .hero-tagbar{position:absolute;right:60.4%;top:23.5%;width:27%;z-index:4;display:flex;align-items:center;gap:9px;
@@ -490,14 +490,14 @@ body.editing .hero-tagbar{overflow:visible}
   opacity:.3;pointer-events:none}
 .hero-tagbar::before{display:none}
 .hero-tagbar .htb-text,.hero-tagbar .htb-ctrls{position:relative;z-index:1}
-.hero-tagbar .htb-text{flex:1;min-width:0;font-family:'IBM Plex Mono',monospace;font-size:clamp(8px,.88vw,12.5px);
+.hero-tagbar .htb-text{flex:1;min-width:0;font-family:'IBM Plex Mono',monospace;font-size:clamp(12px,.88vw,12.5px);
   letter-spacing:.02em;line-height:1.45;color:#EAFBF9;white-space:normal;overflow:hidden}
 .hero-tagbar .htb-text span{outline:none}
 .hero-tagbar .htb-text span[contenteditable="true"]{white-space:normal;overflow:visible;text-overflow:clip;cursor:text}
 .hero-tagbar .htb-text span:empty::before{content:attr(data-ph);opacity:.55;font-style:italic}
 .hero-tagbar .htb-ctrls{flex:none;display:flex;gap:4px;align-self:flex-start;margin-top:.3em}
 .hero-tagbar .htb-ctrls i{width:clamp(8px,.85vw,12px);height:clamp(8px,.85vw,12px);border-radius:2px;background:rgba(255,255,255,.25);display:block}
-@media(max-width:820px){.hero-tagbar{position:static;width:auto;right:auto;margin:0 0 12px}}
+@media(max-width:999px){.hero-tagbar{position:static;width:auto;right:auto;margin:0 0 12px}}
 /* the two Notepad windows — real elements (title bar + menu bar + paper) positioned over where
    the baked-in Notepad graphics used to be, so they can move when the headline text wraps */
 .notepad-win{position:absolute;display:flex;flex-direction:column;overflow:hidden;
@@ -526,10 +526,10 @@ body.editing .notepad-win{overflow:visible}
   font-family:'Segoe UI','Archivo',sans-serif;font-size:clamp(5px,.65vw,10px);color:#222}
 .np-body{flex:1;min-height:0;background:#fff;padding:clamp(4px,1vw,14px) clamp(6px,1.3vw,18px);overflow:hidden;position:relative;z-index:1}
 /* location — the sliver of the back Notepad */
-.win-loc{margin:0;font-family:'Audiowide',cursive;font-size:clamp(7px,.82vw,14px);letter-spacing:0;line-height:1.5;color:#0E5D5A;text-transform:none}
+.win-loc{margin:0;font-family:'Audiowide',cursive;font-size:clamp(12px,.82vw,14px);letter-spacing:0;line-height:1.5;color:#0E5D5A;text-transform:none}
 .win-loc .loc{display:block;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 /* about — the front Notepad page */
-.hero .sub{margin:0;font-family:'Audiowide',cursive!important;font-size:clamp(7px,.82vw,14px)!important;line-height:1.55;color:#4A3018;text-align:left}
+.hero .sub{margin:0;font-family:'Audiowide',cursive!important;font-size:clamp(12px,.82vw,14px)!important;line-height:1.55;color:#4A3018;text-align:left}
 /* drag-to-move / drag-to-resize handles, edit mode only */
 body.editing .notepad-win .np-titlebar{cursor:move}
 body.editing .notepad-win{outline:1.5px dashed transparent}
@@ -540,7 +540,7 @@ body.editing .box-resize-h{display:flex}
 body.editing .text-drag-h{display:flex}
 .text-scale-h{display:none;position:absolute;right:-30px;bottom:0;width:24px;height:24px;border-radius:50%;background:var(--pine);color:var(--paper);border:2px solid var(--paper);box-shadow:2px 2px 0 var(--rule);align-items:center;justify-content:center;font-size:12px;z-index:9;cursor:ns-resize;-webkit-user-select:none;user-select:none}
 body.editing .text-scale-h{display:flex}
-@media(max-width:820px){.text-drag-h,.text-scale-h{display:none!important}}
+@media(max-width:999px){.text-drag-h,.text-scale-h{display:none!important}}
 /* portrait — inside the Paint canvas */
 .portrait-wrap{position:absolute!important;left:52.7%;top:13.2%;width:23.1%!important;z-index:4}
 .hero .portrait{aspect-ratio:370/284!important;width:100%;border:none;border-radius:0;box-shadow:none;background:transparent}
@@ -550,11 +550,11 @@ body.editing .text-scale-h{display:flex}
 /* labels under the desktop icons */
 .star-chrome{position:absolute;left:6.6%;top:9.4%;width:9.6%;z-index:3;pointer-events:none;transform:rotate(-13deg);
   filter:drop-shadow(0 4px 14px rgba(6,60,58,.5))}
-@media(max-width:820px){.star-chrome{display:none}}
+@media(max-width:999px){.star-chrome{display:none}}
 .fil-corner{position:absolute;left:13.1%;bottom:0;width:32.2%;height:24.8%;z-index:1;pointer-events:none;opacity:.85}
-@media(max-width:820px){.fil-corner{display:none}}
+@media(max-width:999px){.fil-corner{display:none}}
 .hero-cursor{position:absolute;left:42.69%;top:66.76%;width:2.62%;z-index:6;pointer-events:none;transform-origin:12% 8%}
-html.js .hero-cursor{animation:curClick 1.6s cubic-bezier(.32,.62,.28,1) both .3s}
+html.js .hero-cursor{animation:curClick .88s cubic-bezier(.32,.62,.28,1) both .17s}
 @keyframes curClick{
  0%{transform:translate(140%,63%) scale(1)}
  15%{transform:translate(95%,43%) scale(1)}
@@ -567,11 +567,11 @@ html.js .hero-cursor{animation:curClick 1.6s cubic-bezier(.32,.62,.28,1) both .3
  100%{transform:translate(0,0) scale(1)}}
 .click-flash{position:absolute;left:21.3%;top:45.45%;width:23.1%;height:27.9%;z-index:5;border-radius:7px;
   background:rgba(10,32,34,.42);opacity:0;pointer-events:none}
-html.js .click-flash{animation:clickFlash .4s ease-out both 1.48s}
+html.js .click-flash{animation:clickFlash .22s ease-out both .81s}
 @keyframes clickFlash{0%{opacity:0}18%{opacity:1}100%{opacity:0}}
-@media(max-width:820px){.hero-cursor,.click-flash{display:none}}
+@media(max-width:999px){.hero-cursor,.click-flash{display:none}}
 .desk-nav{position:absolute;inset:0;z-index:5;pointer-events:none}
-.desk-nav a{position:absolute;top:78.5%;height:15%;width:7.2%;transform:translateX(-50%);display:flex;align-items:flex-end;justify-content:center;padding-bottom:0;pointer-events:auto;cursor:pointer;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:clamp(7px,.8vw,14px);letter-spacing:.06em;color:#FFFFFF;text-shadow:0 1px 2px rgba(0,32,36,.95),0 2px 10px rgba(0,32,36,.9),0 0 3px rgba(0,32,36,.8);text-decoration:none;white-space:nowrap;border-radius:6px;transition:background .2s,transform .2s}
+.desk-nav a{position:absolute;top:78.5%;height:15%;width:7.2%;transform:translateX(-50%);display:flex;align-items:flex-end;justify-content:center;padding-bottom:0;pointer-events:auto;cursor:pointer;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:clamp(12px,.8vw,14px);letter-spacing:.06em;color:#FFFFFF;text-shadow:0 1px 2px rgba(0,32,36,.95),0 2px 10px rgba(0,32,36,.9),0 0 3px rgba(0,32,36,.8);text-decoration:none;white-space:nowrap;border-radius:6px;transition:background .2s,transform .2s}
 .desk-nav a:hover{color:#EAFFFD;background:rgba(255,255,255,.16);text-decoration:underline}
 .desk-nav a.ic1{left:59.8%}
 .desk-nav a.ic2{left:67%}
@@ -579,7 +579,7 @@ html.js .click-flash{animation:clickFlash .4s ease-out both 1.48s}
 .desk-nav a.ic4{left:81.3%}
 .desk-nav a.ic5{left:88.3%}
 .desk-nav a.ic6{left:94.2%}
-@media(max-width:820px){.hero{aspect-ratio:auto;min-height:auto;padding:26px 18px 34px;background:#0E6E70;display:block}
+@media(max-width:999px){.hero{aspect-ratio:auto;min-height:auto;padding:26px 18px 34px;background:#0E6E70;display:block}
  .hero>div:first-of-type{position:static}
  .hero h1{position:static;max-width:none;margin-bottom:12px}
  .notepad-win{position:static;width:auto!important;height:auto!important;margin:0 0 14px}
@@ -590,8 +590,8 @@ html.js .click-flash{animation:clickFlash .4s ease-out both 1.48s}
 .hero-stars{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
 @keyframes heroUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
 @keyframes drawSquig{to{stroke-dashoffset:0}}
-html.js body.loaded .hero h1{animation:heroUp .85s cubic-bezier(.2,.7,.2,1) both}
-html.js body.loaded .hero .portrait-wrap{animation:heroUp .95s cubic-bezier(.2,.7,.2,1) .08s both}
+html.js body.loaded .hero h1{animation:heroUp .47s cubic-bezier(.2,.7,.2,1) both}
+html.js body.loaded .hero .portrait-wrap{animation:heroUp .52s cubic-bezier(.2,.7,.2,1) .04s both}
 html.js body.loaded .hero .squig svg path{stroke-dasharray:1;stroke-dashoffset:1;animation:drawSquig .9s ease .5s forwards}
 @media (prefers-reduced-motion:reduce){
   html.js body.loaded .hero h1,html.js body.loaded .hero .portrait-wrap{animation:none}
@@ -775,6 +775,33 @@ body.editing .post-row{padding-top:40px}
 }
 .cta-turquoise:hover{background:linear-gradient(180deg,#EAFBF9 0%,#A6E9E3 48%,#3DB5AE 52%,#72D4CD 100%)}
 .cta-turquoise:active{box-shadow:inset -1px -1px 0 rgba(255,255,255,.7),inset 1px 1px 0 rgba(6,64,62,.5);transform:translateY(1px)}
+
+/* ---- fix-first pass, 2026-11-26 ---- */
+@media(min-width:1000px){
+  .notepad-back{width:21%}
+  .notepad-front{height:auto;min-height:24%;width:max(27%, 300px);top:calc(31.45% + clamp(88px, 7vw, 106px) + var(--notepad-shift, 0px))}
+}
+.win-loc .loc{white-space:normal}
+@media(max-width:999px){
+  .hero-tagbar,.notepad-win{max-width:560px;margin-left:auto;margin-right:auto}
+  .desk-nav a{width:auto;height:auto;min-height:44px;align-items:center;padding:0 8px}
+}
+/* case studies: a centred reading column; images stay wider */
+.post>:not(.img):not(.imggrid):not(.btn){max-width:560px;margin-inline:auto}
+.post>.filelink{display:flex;width:max-content;margin-left:max(0px, calc(50% - 280px))}
+/* invisible 44px-tall hit areas; the buttons look the same */
+header.top nav a,header.top .brand,.disc-more,.post .back{position:relative}
+header.top nav a::after,header.top .brand::after,.disc-more::after,.post .back::after{
+  content:'';position:absolute;left:0;right:0;top:50%;height:max(100%,44px);transform:translateY(-50%)}
+
+/* ---- about-me Notepad inside the hero (old about section folded in, 2026-11-29) ---- */
+.notepad-about{left:77.8%;top:calc(11% + var(--notepad-shift, 0px));width:20%;height:auto;z-index:5;text-align:left}
+.np-about .page-notes{display:flex;flex-direction:column;gap:clamp(4px,.6vw,10px)}
+.np-about h3{margin:0 0 .15em;font-family:'Audiowide',cursive;font-weight:400;font-size:clamp(10px,.8vw,13px);color:#0E5D5A;text-transform:lowercase}
+.np-about ul{margin:0;padding:0}
+.np-about li{list-style:none;position:relative;padding:.1em 0 .1em 1.1em;font-family:'Archivo',sans-serif;font-size:clamp(9px,.74vw,12.5px);line-height:1.4;color:#4A3018}
+.np-about li::before{content:'✶';position:absolute;left:0;top:.1em;color:var(--pop);font-size:.85em}
+@media(max-width:999px){.np-about h3{font-size:14px}.np-about li{font-size:13px}}
 </style>
 </head>
 <body data-theme="bathroom" class="loaded" style="--paper: #F2EFE8; --paper-deep: #EAECE7; --pine: #573F2D; --lilac: #57BDBA; --lilac-tint: #CFE4E3; --mist: #D0D0E4; --pop: #57BDBA; --plum: #876340;">
@@ -796,7 +823,23 @@ body.editing .post-row{padding-top:40px}
   
 
 <div class="page" data-page="home">
-  <section class="hero" style="--notepad-shift: 0px;">
+  
+
+  <!-- washi removed: too much pattern here -->
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee-track"><span>research ✶</span><span>ux design ✶</span><span>art ✶</span><span>human interaction ✶</span><span>dartmouth ’28 ✶</span><span>research ✶</span><span>ux design ✶</span><span>art ✶</span><span>human interaction ✶</span><span>dartmouth ’28 ✶</span></div></div>
+
+  <div class="washi tile-b" aria-hidden="true"></div>
+
+  <!-- Featured projects -->
+  <div class="featured-section">
+    <div class="featured-head reveal in"><h2>Selected <em>Pieces</em></h2></div>
+    <div id="featured-row"><div class="disc-card reveal in" data-cat="design"><div class="player-frame" data-cat="design" onclick="openPost('evergreen')"><div class="player-screen"><div class="player-cover"><img src="assets/b3ae3b36d12968ef.jpg" alt=""></div></div></div><div class="player-caption"><span class="disc-eyebrow">UI/UX</span><span class="disc-title">Evergreen: insight tools for Dartmouth's AI wellness platform</span><a class="disc-more" onclick="event.stopPropagation();go('design')">Discover more in UI/UX →</a></div></div><div class="disc-card reveal in" data-cat="research"><div class="player-frame" data-cat="research" onclick="openPost('kpop')"><div class="player-screen"><div class="player-cover"><img src="assets/09523084310cdc4b.jpg" alt=""></div></div></div><div class="player-caption"><span class="disc-eyebrow">Research</span><span class="disc-title">What makes a K-pop idol Instagram famous?</span><a class="disc-more" onclick="event.stopPropagation();go('research')">Discover more in Research →</a></div></div><div class="disc-card reveal in" data-cat="art"><div class="player-frame" data-cat="art" onclick="openPost('post-9-1-154')"><div class="player-screen"><div class="player-cover"><img src="assets/7a289ada15d152a1.jpg" alt=""></div></div></div><div class="player-caption"><span class="disc-eyebrow">Art</span><span class="disc-title">Drawing II-III Portfolio</span><a class="disc-more" onclick="event.stopPropagation();go('art')">Discover more in Art →</a></div></div></div>
+  </div>
+
+  <div class="washi tile-cd" aria-hidden="true"></div>
+
+  <!-- Intro: portrait + about me (moved below projects 2026-11-29) -->
+  <section class="hero" id="sec-about" style="--notepad-shift: 0px;">
     <!-- swirl removed -->
     <img class="star-patch" alt="" aria-hidden="true" src="assets/ab7ec57eb614f396.png">
     <!-- hero stars removed 2026-08-18 -->
@@ -833,10 +876,20 @@ body.editing .post-row{padding-top:40px}
       </div>
       <span class="box-resize-h" data-key="notepadFront" title="Drag to resize">⤢</span>
     </div>
+    <div class="notepad-win notepad-about" id="notepadAbout" aria-label="About me">
+      <div class="np-titlebar">
+        <svg class="np-icon" viewBox="0 0 16 16"><path d="M3 1.2h6.2L12.8 4.8V14.8H3z" fill="#eaf3fb" stroke="#5b7fa6" stroke-width="1"></path><path d="M9.2 1.2V4.8H12.8" fill="none" stroke="#5b7fa6" stroke-width="1"></path></svg>
+        <span class="np-title">about-me.txt - Notepad</span>
+        <span class="np-btns"><span class="np-btn np-min"></span><span class="np-btn np-max"></span><span class="np-btn np-close">✕</span></span>
+      </div>
+      <div class="np-menubar"><span>File</span><span>Edit</span><span>Format</span><span>View</span><span>Help</span></div>
+      <div class="np-body"><div class="np-about" id="hero-about"></div></div>
+      <span class="box-resize-h" data-key="notepadAbout" title="Drag to resize">⤢</span>
+    </div>
     <div class="portrait-wrap" style="width: min(610px, 88vw);">
       <div class="portrait" id="hero-portrait" style="aspect-ratio: 4 / 3;" data-img="" onclick="editImg('hero.portrait')"><img src="assets/1a35ee55e937e613.jpg" alt="Portrait"></div>
       <img class="star-patch sp2" alt="" aria-hidden="true" src="assets/ab7ec57eb614f396.png">
-  <!-- lily removed -->&gt;
+  <!-- lily removed -->
       <div class="resize-h" id="resizeH" title="Drag to resize the photo">⤢</div>
       <!-- spin-stamp removed -->
     </div>
@@ -845,22 +898,6 @@ body.editing .post-row{padding-top:40px}
       <a onclick="goToAbout()" class="ic4">about me</a><a onclick="resumeAction()" class="ic5">resume</a><a onclick="openContact()" class="ic6">contact</a>
     </div>
   </div></section>
-
-  <!-- washi removed: too much pattern here -->
-  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee-track"><span>research ✶</span><span>ux design ✶</span><span>art ✶</span><span>human interaction ✶</span><span>dartmouth ’28 ✶</span><span>research ✶</span><span>ux design ✶</span><span>art ✶</span><span>human interaction ✶</span><span>dartmouth ’28 ✶</span></div></div>
-
-  <div class="washi tile-b" aria-hidden="true"></div>
-
-  <!-- Featured projects -->
-  <div class="featured-section">
-    <div class="featured-head reveal in"><h2>Selected <em>Pieces</em></h2></div>
-    <div id="featured-row"><div class="disc-card reveal in" data-cat="design"><div class="player-frame" data-cat="design" onclick="openPost('evergreen')"><div class="player-screen"><div class="player-cover"><img src="assets/b3ae3b36d12968ef.jpg" alt=""></div></div></div><div class="player-caption"><span class="disc-eyebrow">UI/UX</span><span class="disc-title">Evergreen: insight tools for Dartmouth's AI wellness platform</span><a class="disc-more" onclick="event.stopPropagation();go('design')">Discover more in UI/UX →</a></div></div><div class="disc-card reveal in" data-cat="research"><div class="player-frame" data-cat="research" onclick="openPost('kpop')"><div class="player-screen"><div class="player-cover"><img src="assets/09523084310cdc4b.jpg" alt=""></div></div></div><div class="player-caption"><span class="disc-eyebrow">Research</span><span class="disc-title">What makes a K-pop idol Instagram famous?</span><a class="disc-more" onclick="event.stopPropagation();go('research')">Discover more in Research →</a></div></div><div class="disc-card reveal in" data-cat="art"><div class="player-frame" data-cat="art" onclick="openPost('post-9-1-154')"><div class="player-screen"><div class="player-cover"><img src="assets/7a289ada15d152a1.jpg" alt=""></div></div></div><div class="player-caption"><span class="disc-eyebrow">Art</span><span class="disc-title">Drawing II-III Portfolio</span><a class="disc-more" onclick="event.stopPropagation();go('art')">Discover more in Art →</a></div></div></div>
-  </div>
-
-  <div class="washi tile-cd" aria-hidden="true"></div>
-
-  <!-- About me -->
-  <div class="about-cols reveal in" id="sec-about"><div class="page-notes"><div class="col"><h3 contenteditable="true" data-ed="about.0.heading">currently</h3><ul><li contenteditable="true" data-ed="about.0.items.0">Design work at DALI Lab</li><li contenteditable="true" data-ed="about.0.items.1">Getting into photography</li><li contenteditable="true" data-ed="about.0.items.2">Looking for summer internships ✶</li></ul></div><div class="col"><h3 contenteditable="true" data-ed="about.1.heading">interests</h3><ul><li contenteditable="true" data-ed="about.1.items.0">AI influence on modern society</li><li contenteditable="true" data-ed="about.1.items.1">Music: Shakira, Charly García</li><li contenteditable="true" data-ed="about.1.items.2">Social media as a design space</li></ul></div><div class="col"><h3 contenteditable="true" data-ed="about.2.heading">ask me about</h3><ul><li contenteditable="true" data-ed="about.2.items.0">How design shapes human interaction</li><li contenteditable="true" data-ed="about.2.items.1">The perfect Instagram story layout</li><li contenteditable="true" data-ed="about.2.items.2">Predicting K-pop follower counts with ML</li></ul></div></div></div>
 
   <div class="washi tile-a" aria-hidden="true"></div>
 
@@ -1057,7 +1094,7 @@ function renderAll(){
   document.getElementById('marquee-track').innerHTML=m+m;
 
   // about
-  document.getElementById('sec-about').innerHTML='<div class="page-notes">'+SITE.about.map((col,i)=>
+  const _ha=document.getElementById('hero-about'); if(_ha)_ha.innerHTML='<div class="page-notes">'+SITE.about.map((col,i)=>
     '<div class="col"><h3'+ed('about.'+i+'.heading')+'>'+esc(col.heading)+'</h3><ul>'+
     col.items.map((li,j)=>'<li'+ed('about.'+i+'.items.'+j)+'>'+esc(li)+'</li>').join('')+'</ul></div>').join('')+
     '</div>';
@@ -1211,7 +1248,7 @@ function saveBoxLayout(el,key){
 }
 function wireDragBoxes(){
   document.querySelectorAll('.notepad-win[id]').forEach(el=>{
-    const key=el.id==='notepadBack'?'notepadBack':'notepadFront';
+    const key=el.id;
     applyBoxLayout(el,key,true);
     if(el.__dragWired)return; el.__dragWired=true;
     const titlebar=el.querySelector('.np-titlebar');
@@ -1900,10 +1937,10 @@ function typeTitle(){
   const tick=()=>{
     if(si>=spans.length){ caret.remove(); if(svg){svg.style.transition='opacity .6s'; svg.style.opacity='1';} return; }
     const t=texts[si];
-    if(ci<t.length){ spans[si].textContent=t.slice(0,ci+1); ci++; spans[si].insertAdjacentElement('afterend',caret); setTimeout(tick, 75+Math.random()*55); }
-    else { si++; ci=0; setTimeout(tick, 200); }
+    if(ci<t.length){ spans[si].textContent=t.slice(0,ci+1); ci++; spans[si].insertAdjacentElement('afterend',caret); setTimeout(tick, 45+Math.random()*30); }
+    else { si++; ci=0; setTimeout(tick, 110); }
   };
-  setTimeout(tick, 450);
+  setTimeout(tick, 200);
 }
 /* safety net: no matter what happens above, never leave the page invisible */
 setTimeout(()=>document.body.classList.add('loaded'), 4000);
@@ -1928,5 +1965,4 @@ syncHeadH();
 
 
 
-<script data-goatcounter="https://siennaaylaian.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>
