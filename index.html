@@ -877,6 +877,87 @@ header.top nav a::after,header.top .brand::after,.disc-more::after,.post .back::
   .cs-main .post-quote{max-width:none}
   .post>.post-hook{margin:18px 0 26px!important}
 }
+
+/* ---- case study layout v3 (2026-12-01) ---- */
+.post-modal .post.cs{max-width:none;padding:0 0 56px;position:relative}
+.post-modal .pm-back{position:fixed;top:14px;left:14px;margin:0}
+.post-modal .post:not(.cs){padding-top:96px}
+.post.cs>.btn.tiny{position:absolute;right:20px;top:20px;z-index:5}
+.post.cs>.cs-hero,.post.cs>.cs-strip,.post.cs>.cs-band,.post.cs>.cs-more{max-width:none!important;margin:0!important}
+.cs-wrap{max-width:1200px;margin:0 auto;padding:0 clamp(20px,5vw,72px)}
+.cs-eyebrow{font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--plum)}
+/* hero */
+.cs-hero{background:radial-gradient(120% 140% at 0% 0%,#2A9D97 0%,#0E6E70 45%,#0A4F52 100%);color:#fff;padding:112px 0 72px;position:relative;overflow:hidden}
+.cs-hero::after{content:'';position:absolute;inset:auto 0 0;height:6px;background:linear-gradient(90deg,var(--lilac),#F3C98B,var(--plum))}
+.cs-hero-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:center}
+.cs-hero-in:not(:has(.cs-win)){grid-template-columns:1fr}
+.cs-hero .cs-eyebrow{color:#9BE8DF}
+.cs-hero h1{font-family:'Abril Fatface',serif;font-weight:400;color:#fff;font-size:clamp(34px,4.4vw,62px);line-height:1.06;margin:14px 0 0;text-shadow:0 3px 18px rgba(4,40,44,.45)}
+.cs-hero .post-hook{margin:26px 0 0!important;max-width:none!important;background:rgba(255,255,255,.1);border-left:5px solid #9BE8DF;border-radius:0 14px 14px 0;padding:16px 22px}
+.cs-hero .post-hook span{color:#E3FBF8}
+.cs-win{margin:0;background:#fff;border-radius:8px 8px 4px 4px;overflow:hidden;box-shadow:0 24px 50px -18px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.25)}
+.cs-win-bar{display:flex;align-items:center;gap:6px;height:30px;padding:0 0 0 12px;background:linear-gradient(to bottom,#eef6fd 0%,#d3e9fc 22%,#bfe0fb 60%,#a8d3f7 100%)}
+.cs-win-bar span{flex:1;font-family:'Segoe UI','Archivo',sans-serif;font-size:12px;color:rgba(28,30,34,.7)}
+.cs-win-bar i{width:30px;height:30px;background:linear-gradient(to bottom,#f5f9fd,#d7e7f6)}
+.cs-win-bar i.x{display:grid;place-items:center;font-style:normal;color:#fff;font-size:12px;font-weight:700;background:linear-gradient(135deg,#c8a480 0%,#8a6647 42%,#6b4a2f 72%,#4a3018 100%)}
+.cs-win-img{background:linear-gradient(135deg,var(--lilac-tint),#F3E3CF)}
+.cs-win-img img{display:block;width:100%;max-height:460px;object-fit:contain}
+.cs-win figcaption{margin:0;padding:8px 12px;background:#F4FAF9;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+/* info strip */
+.cs-strip{background:#F6EBD5;border-bottom:1px solid rgba(135,99,64,.2)}
+.cs-strip dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px 40px;margin:0;padding:34px 0}
+.cs-strip dt{font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--plum);margin-bottom:6px}
+.cs-strip dd{margin:0;font-family:'Archivo',sans-serif;font-size:16px;line-height:1.45;color:var(--pine)}
+/* section bands */
+.cs-band{padding:84px 0}
+.cs-band.band-a{background:#F4F2EC}
+.cs-band.band-b{background:#E3EFED}
+.cs-sec{display:flow-root}
+.cs-sec>.cs-label{float:left;width:270px}
+.cs-sec>:not(.cs-label){margin-left:334px}
+.cs-sec>.cs-split,.cs-sec>.imggrid,.cs-sec>.img,.cs-sec>.img+.cap,.cs-sec>.post-stats,.cs-sec>.post-quote{clear:both;margin-left:0}
+.cs-sec>.cs-label+*{margin-top:0}
+.cs-sec>p{max-width:740px;font-size:17.5px}
+.cs-label .post-h2{flex-direction:column;align-items:flex-start;gap:16px;margin:0;padding:0 0 14px;font-size:34px;line-height:1.08}
+.cs-label .post-h2 .h-num{min-width:56px;height:56px;font-size:19px;border-radius:16px}
+.cs-sec .post-h3{margin:34px 0 6px}
+.cs-sec>.img.natural{max-width:min(100%,980px);margin:34px auto 0!important}
+.cs-sec>.img+.cap{text-align:center;margin:12px 0 26px}
+.cs-sec>.imggrid{margin:34px 0}
+.cs-sec>.filelink{display:block;width:fit-content;margin-top:8px;margin-bottom:12px}
+.cs-sec>.post-quote{max-width:900px;margin:40px auto!important;padding:28px 0;background:none;border:0;border-top:2px solid var(--lilac);border-bottom:2px solid var(--lilac);border-radius:0;text-align:center;font-size:clamp(20px,2vw,26px);line-height:1.5}
+.cs-sec>.post-stats{margin:30px 0;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px}
+.cs-sec>.post-stats>div{background:#fff;padding:22px;border-radius:16px}
+.cs-sec>.post-stats b{font-size:44px}
+.cs-sec>.cs-split{margin:40px 0;gap:56px}
+.cs-band.band-b .post-stats>div{background:#F7FCFB}
+p.cs-statement{font-family:'Newsreader',serif;font-size:clamp(22px,2.3vw,31px);line-height:1.4;color:var(--pine);max-width:820px}
+/* more work */
+.cs-more{background:#0E6E70;padding:76px 0 84px;color:#fff}
+.cs-more .cs-eyebrow{color:#9BE8DF}
+.cs-more h2{font-family:'Abril Fatface',serif;font-weight:400;font-size:clamp(30px,3.4vw,44px);margin:10px 0 30px;color:#fff}
+.cs-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.cs-card{display:flex;flex-direction:column;gap:8px;cursor:pointer;color:#fff;text-decoration:none;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:12px 12px 18px;transition:transform .25s,background .25s}
+.cs-card:hover{transform:translateY(-4px);background:rgba(255,255,255,.14)}
+.cs-card-img{display:block;aspect-ratio:5/4;border-radius:10px;overflow:hidden;background:var(--lilac-tint)}
+.cs-card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.cs-card:hover .cs-card-img img{transform:scale(1.04)}
+.cs-card-cat{margin-top:6px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#9BE8DF}
+.cs-card-title{font-family:'Abril Fatface',serif;font-size:20px;line-height:1.2}
+.cs-card-go{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.08em;color:#F3C98B;margin-top:auto}
+.post.cs>.divider{margin-top:40px}
+@media(max-width:999px){
+  .cs-hero{padding:96px 0 52px}
+  .cs-hero-in{grid-template-columns:1fr;gap:32px}
+  .cs-band{padding:56px 0}
+  .cs-sec>.cs-label{float:none;width:auto}
+  .cs-sec>:not(.cs-label){margin-left:0}
+  .cs-label .post-h2{flex-direction:row;align-items:center;font-size:26px;margin-bottom:10px}
+  .cs-label .post-h2 .h-num{min-width:42px;height:42px;font-size:15px}
+  .cs-cards{grid-template-columns:1fr}
+  .cs-strip dl{grid-template-columns:1fr 1fr}
+}
+@media(max-width:560px){.cs-strip dl{grid-template-columns:1fr}}
 </style>
 </head>
 <body data-theme="bathroom" class="loaded" style="--paper: #F2EFE8; --paper-deep: #EAECE7; --pine: #573F2D; --lilac: #57BDBA; --lilac-tint: #CFE4E3; --mist: #D0D0E4; --pop: #57BDBA; --plum: #876340;">
@@ -1525,22 +1606,24 @@ function pickResume(){ pickFile((name,data)=>{ SITE.resume=SITE.resume||{}; SITE
 function linkResume(){ const cur=(SITE.resume&&SITE.resume.src&&SITE.resume.src.indexOf('data:')!==0)?SITE.resume.src:''; const u=prompt('Paste a link to your résumé (PDF, Google Drive, etc.):',cur); if(u!=null){ SITE.resume=SITE.resume||{}; SITE.resume.src=u.trim(); SITE.resume.preview=''; if(!SITE.resume.label)SITE.resume.label='View résumé'; afterResume(); } }
 function removeResume(){ if(SITE.resume){SITE.resume.src='';SITE.resume.name='';} afterResume(); }
 
-/* wide case-study layout (2026-12-01): intro beside the role card, each section's title in a
-   side column that flips left/right, and text + picture pairs set side by side in a zig-zag */
-function caseLayout(p,blockHtml){
+/* case-study layout v3 (2026-12-01), adapted from editorial case studies:
+   teal hero band (title + hook + cover in a window frame) -> cream info strip -> full-width
+   section bands that alternate colour, title on the left and text on the right, pictures /
+   stats / quotes stretching the full width -> "more case studies" cards */
+function caseLayout(p,blockHtml,cov){
   const body=p.body.filter(b=>!b.__hoisted);
   const secs=[]; let cur={h:null,blocks:[]};
   body.forEach(b=>{ if(b.t==='h'){ secs.push(cur); cur={h:b,blocks:[]}; } else cur.blocks.push(b); });
   secs.push(cur);
+  const isQuote=b=>b.t==='p'&&/^[“"]/.test(b.text||'');
+  const isText=b=>b.t==='p'&&!isCardText(b.text)&&!isStatsText(b.text)&&!isQuote(b);
   let flip=0;
-  const isText=b=>b.t==='p'&&!isCardText(b.text)&&!isStatsText(b.text);
+  const split=(txt,img)=>'<div class="cs-split '+((flip++%2)?'img-left':'img-right')+'"><div class="cs-split-text">'+txt.map(blockHtml).join('')+'</div><div class="cs-split-media">'+blockHtml(img)+'</div></div>';
   function flow(blocks){
     let out='',run=[];
     const flush=()=>{ out+=run.map(blockHtml).join(''); run=[]; };
-    const split=(txt,img)=>'<div class="cs-split '+((flip++%2)?'img-left':'img-right')+'"><div class="cs-split-text">'+txt.map(blockHtml).join('')+'</div><div class="cs-split-media">'+blockHtml(img)+'</div></div>';
     for(let i=0;i<blocks.length;i++){
       const b=blocks[i];
-      /* some posts (e.g. the drawing portfolio) describe the picture ABOVE each paragraph */
       if(p.textAfterImage&&b.t==='img'&&b.src&&blocks[i+1]&&isText(blocks[i+1])){
         flush(); const txt=[]; while(blocks[i+1]&&isText(blocks[i+1]))txt.push(blocks[++i]);
         out+=split(txt,b); continue;
@@ -1551,17 +1634,27 @@ function caseLayout(p,blockHtml){
     }
     flush(); return out;
   }
-  let html='', n=0;
+  const card=(!secs[0].h)?secs[0].blocks.find(b=>b.t==='p'&&isCardText(b.text)):null;
+  const meta=card?card.text.split('\n').filter(x=>x.trim()).map(l=>{const i=l.indexOf(' — ');return [l.slice(0,i),l.slice(i+3)];})
+                 :[['Date',p.year],['Type',p.meta]].filter(x=>x[1]);
+  let html='<header class="cs-hero"><div class="cs-wrap cs-hero-in"><div class="cs-hero-text">'+
+    '<div class="cs-eyebrow">'+esc(codeFor(p))+' · '+esc(p.year||'')+'</div><h1>'+esc(p.title)+'</h1>'+
+    (p.hook?'<p class="post-hook"><span>'+esc(p.hook)+'</span></p>':'')+'</div>'+
+    (cov.src?'<figure class="cs-win"><div class="cs-win-bar"><span>'+esc(p.id)+'.png</span><i></i><i></i><i class="x">✕</i></div><div class="cs-win-img"><img src="'+esc(cov.src)+'" alt=""></div>'+(cov.cap?'<figcaption>'+esc(cov.cap)+'</figcaption>':'')+'</figure>':'')+
+    '</div></header>';
+  if(meta.length)html+='<div class="cs-strip"><div class="cs-wrap"><dl>'+meta.map(m=>'<div><dt>'+esc(m[0])+'</dt><dd>'+esc(m[1])+'</dd></div>').join('')+'</dl></div></div>';
+  let n=0;
   secs.forEach(sec=>{
-    if(!sec.h){
-      if(!sec.blocks.length)return;
-      const card=sec.blocks.find(b=>b.t==='p'&&isCardText(b.text));
-      html+=card?'<div class="cs-intro has-card"><div class="cs-intro-main">'+flow(sec.blocks.filter(b=>b!==card))+'</div><aside class="cs-intro-card">'+blockHtml(card)+'</aside></div>'
-                :'<div class="cs-intro">'+flow(sec.blocks)+'</div>';
-      return;
-    }
-    html+='<section class="cs-sec '+((n++%2)?'head-right':'head-left')+'"><div class="cs-side">'+blockHtml(sec.h)+'</div><div class="cs-main">'+flow(sec.blocks)+'</div></section>';
+    const blocks=sec.blocks.filter(b=>b!==card);
+    if(!sec.h&&!blocks.length)return;
+    const label=sec.h?blockHtml(sec.h):'<h2 class="post-h2"><span class="h-num">✶</span>'+(p.section==='art'?'The work':'Overview')+'</h2>';
+    html+='<div class="cs-band '+((n++%2)?'band-b':'band-a')+'"><div class="cs-wrap"><section class="cs-sec"><div class="cs-label">'+label+'</div>'+((sec.h&&blocks.length===1&&isText(blocks[0])&&String(blocks[0].text).length<320)?'<p class="cs-statement">'+nl2br(blocks[0].text)+'</p>':flow(blocks))+'</section></div></div>';
   });
+  const i0=SITE.projects.indexOf(p);
+  const more=SITE.projects.slice(i0+1).concat(SITE.projects.slice(0,i0)).filter(x=>!x.externalUrl&&x.cover).slice(0,3);
+  if(more.length)html+='<div class="cs-more"><div class="cs-wrap"><div class="cs-eyebrow">Keep exploring</div><h2>More work</h2><div class="cs-cards">'+
+    more.map(x=>'<a class="cs-card" onclick="openPost(\''+x.id+'\')"><span class="cs-card-img"><img src="'+esc(x.cover)+'" alt="" loading="lazy"></span><span class="cs-card-cat">'+esc(SECTIONS[x.section]||'')+' · '+esc(x.year||'')+'</span><span class="cs-card-title">'+esc(x.title)+'</span><span class="cs-card-go">Read →</span></a>').join('')+
+    '</div></div></div>';
   return html;
 }
 function isCardText(t){ t=String(t||''); const l=t.split('\n').filter(x=>x.trim()); return /^Role —/.test(t)&&l.every(x=>/^[A-Z][^—]{0,24} — /.test(x)); }
@@ -1582,6 +1675,7 @@ function openPost(id){
   if(p.externalUrl){ window.open(p.externalUrl,'_blank','noopener'); return; }
   window.__curPost=id;
   document.getElementById('post-body').classList.toggle('plain',id==='evergreen');
+  document.getElementById('post-body').classList.add('cs');
   const secName=SECTIONS[p.section];
   /* cover sits right under the title; if the post already opens with that same picture, lift it (with its caption) up instead of showing it twice */
   const _firstImg=p.body.find(b=>b.t==='img'), _dupe=p.cover&&_firstImg&&_firstImg.src===p.cover;
@@ -1597,14 +1691,10 @@ function openPost(id){
     if(b.t==='h'){ const mm=/^(\d+)\s*·\s*(.*)$/.exec(b.text||''); return '<h2 class="post-h2">'+(mm?'<span class="h-num">'+esc(mm[1])+'</span>'+esc(mm[2]):esc(b.text))+'</h2>'; }
     return '';
   };
-  const bodyHtml=caseLayout(p,blockHtml);
+  const bodyHtml=caseLayout(p,blockHtml,{src:p.cover&&!p.hideCover?p.cover:'',cap:_dupe&&_firstImg.cap?_firstImg.cap:''});
   p.body.forEach(b=>{delete b.__hoisted;});
   document.getElementById('post-body').innerHTML=
     (editMode?'<button class="btn tiny" style="float:right" onclick="editPost(\''+p.id+'\')">✎ edit this post</button>':'')+
-    '<div class="postmeta"><b>'+esc(codeFor(p))+'</b> · '+esc(p.year)+' · '+esc(p.meta)+'</div>'+
-    '<h1>'+esc(p.title)+'</h1>'+
-    (p.hook?'<p class="post-hook"><span>'+esc(p.hook)+'</span></p>':'')+
-    coverHtml+
     bodyHtml+
     '<div class="divider">✶ ✶ ✶</div>'+
     '<p style="text-align:center"><a class="back" onclick="closePost()">← Close</a>&nbsp;&nbsp;&nbsp;<a class="back" onclick="closePost();openContact()">Get in touch →</a></p>';
@@ -1634,7 +1724,7 @@ function wirePostReveal(){
   const modal=document.getElementById('postModal');
   const items=[];
   document.querySelectorAll('#post-body > *').forEach(el=>{
-    if(el.matches('.cs-sec,.cs-intro')) el.querySelectorAll(':scope > .cs-side > *, :scope > .cs-main > *, :scope > .cs-intro-main > *, :scope > .cs-intro-card > *, :scope > .cs-split, :scope > p, :scope > a, :scope > .imggrid, :scope > .img, :scope > .cap, :scope > blockquote, :scope > h3, :scope > .post-stats').forEach(x=>items.push(x));
+    if(el.matches('.cs-band,.cs-more,.cs-strip')) el.querySelectorAll('.cs-sec > *, .cs-cards > *, dl > div').forEach(x=>items.push(x));
     else items.push(el);
   });
   items.forEach(el=>{
